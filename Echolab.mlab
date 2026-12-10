@@ -1,0 +1,1163 @@
+// MDL v1 utf8
+mevislabVersion = 5.0.0.6
+network {
+  watchlist = ""
+}
+module ImageLoad {
+  internal {
+    frame = "625 293 144 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "1081 519 475 368"
+        relativePosition = "0.3587 0.0702"
+        sizeHint = "475 368"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageLoad
+    filename = "C:/Users/walid/Downloads/benign (1).png"
+    autoLoad = TRUE
+    readRaw = FALSE
+    rawX = 1
+    rawY = 1
+    rawZ = 1
+    rawC = 1
+    rawT = 1
+    rawU = 1
+    dataTypeRaw = "unsigned int8"
+    planarConfig = Contiguous
+    byteOrder = LittleEndian
+    dataOffset = 0
+    pageSizeHint = "0 0 0 0 0 0"
+    suppressErrorLog = FALSE
+    dicomIgnoreHalfVoxelShift = FALSE
+    enableCheckSumTests = FALSE
+  }
+}
+module View2D {
+  internal {
+    frame = "693 53 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "1111 110 400 400"
+        relativePosition = "0.3535 -0.3783"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.5
+    lutWidth = 255
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "849 357 96 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic1
+    function = Add
+    constant = 1
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "901 229 104 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "625 477 286 67"
+        relativePosition = "0.0000 0.0241"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic11
+    function = Log
+    constant = 1
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "873 141 144 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "625 477 286 67"
+        relativePosition = "0.0000 0.0241"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic12
+    function = Multiply
+    constant = 45.9859
+  }
+}
+module View2D {
+  internal {
+    frame = "877 45 120 56"
+    moduleGroupName = ""
+  }
+  fields {
+    instanceName = View2D1
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.499987722046
+    lutWidth = 254.999975444093
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module ColorModelConverter {
+  internal {
+    frame = "685 493 152 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "262 468"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ColorModelConverter
+    directionSelect = "RGB to Gray"
+    automaticConvert = FALSE
+  }
+}
+module ImagePropertyConvert {
+  internal {
+    frame = "957 509 152 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "317 652"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImagePropertyConvert
+    changeDimensionInfo = FALSE
+    cDimInfo = ""
+    tDimInfo = ""
+    uDimInfo = ""
+    a00 = 1
+    a01 = 0
+    a02 = 0
+    a03 = 0
+    a10 = 0
+    a11 = 1
+    a12 = 0
+    a13 = 0
+    a20 = 0
+    a21 = 0
+    a22 = 1
+    a23 = 0
+    a30 = 0
+    a31 = 0
+    a32 = 0
+    a33 = 1
+    worldMatrix = "1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1"
+    changeDatatype = TRUE
+    datatype = float
+    changePageSize = FALSE
+    pageSizeX = 32
+    pageSizeY = 32
+    pageSizeZ = 1
+    pageSizeC = 1
+    pageSizeT = 1
+    pageSizeU = 1
+    changeMinGrayValue = FALSE
+    minGrayValue = 0
+    changeMaxGrayValue = FALSE
+    maxGrayValue = 1
+    changeWorldMatrix = FALSE
+    voxelSizeX = 1
+    voxelSizeY = 1
+    voxelSizeZ = 1
+    autoApply = TRUE
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "965 365 120 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "625 477 286 67"
+        relativePosition = "0.0000 0.0241"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic13
+    function = DivideImgConst
+    constant = 255
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "1093 245 104 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "625 477 286 67"
+        relativePosition = "0.0000 0.0241"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic14
+    function = Power
+    constant = 0.5
+  }
+}
+module Arithmetic1 {
+  internal {
+    frame = "1101 141 104 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "625 477 286 67"
+        relativePosition = "0.0000 0.0241"
+        sizeHint = "284 67"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic15
+    function = Multiply
+    constant = 255
+  }
+}
+module View2D {
+  internal {
+    frame = "1069 53 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "1110 134 400 400"
+        relativePosition = "0.3529 -0.3520"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D2
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.5
+    lutWidth = 255
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module HistogramEqualization {
+  internal {
+    frame = "1245 157 152 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "691 478 199 64"
+        relativePosition = "0.0150 0.0252"
+        sizeHint = "152 64"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = HistogramEqualization
+    numBins = 256
+    isFloatImage = TRUE
+    shouldOnlyNormalize = FALSE
+  }
+}
+module View2D {
+  internal {
+    frame = "1245 61 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D3
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.5
+    lutWidth = 255
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module itkAdaptiveHistogramEqualizationImageFilter {
+  internal {
+    frame = "1297 285 272 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "619 321 297 379"
+        relativePosition = "0.0000 -0.1469"
+        sizeHint = "297 379"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = itkAdaptiveHistogramEqualizationImageFilter
+    updateMode = AutoUpdate
+    applyMode = AutoApply
+    minValue = 0
+    maxValue = 255
+    applyMinMax = FALSE
+    autoSetMinMax = TRUE
+    clampOutImageValues = FALSE
+    lowerOutSideMode = MinValue
+    upperOutSideMode = MaxValue
+    lowerOutSideValue = 0
+    upperOutSideValue = 0
+    kernel = ""
+    alpha = 0.30000001
+    beta = 0.30000001
+    coordinateTolerance = 1e-06
+    directionTolerance = 1e-06
+  }
+}
+module View2D {
+  internal {
+    frame = "1421 69 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "1145 162 400 400"
+        relativePosition = "0.3757 -0.3213"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D4
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 127.5
+    lutWidth = 255
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module PythonImage {
+  internal {
+    frame = "1669 293 104 56"
+    moduleGroupName = ""
+  }
+  fields {
+    instanceName = PythonImage
+  }
+}
+module RunPythonScript {
+  internal {
+    frame = "1729 165 160 56"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "454 357 627 306"
+        relativePosition = "0.0000 -0.1075"
+        sizeHint = "627 306"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = RunPythonScript
+    in0 = ""
+    in1 = ""
+    in2 = ""
+    in3 = ""
+    in4 = ""
+    in5 = ""
+    in6 = ""
+    in7 = ""
+    in8 = ""
+    in9 = ""
+    inBaseComment = inBase
+    inComment0 = in0
+    inComment1 = in1
+    inComment2 = in2
+    inComment3 = in3
+    inComment4 = in4
+    inComment5 = in5
+    inComment6 = in6
+    inComment7 = in7
+    inComment8 = in8
+    inComment9 = in9
+    autoUpdate = TRUE
+    autoApply0 = TRUE
+    autoApply1 = TRUE
+    autoApply2 = TRUE
+    autoApply3 = TRUE
+    autoApply4 = TRUE
+    autoApply5 = TRUE
+    autoApply6 = TRUE
+    autoApply7 = TRUE
+    autoApply8 = TRUE
+    autoApply9 = TRUE
+    out0 = ""
+    out1 = ""
+    out2 = ""
+    out3 = ""
+    out4 = ""
+    out5 = ""
+    out6 = ""
+    out7 = ""
+    out8 = ""
+    out9 = ""
+    outComment0 = out0
+    outComment1 = out1
+    outComment2 = out2
+    outComment3 = out3
+    outComment4 = out4
+    outComment5 = out5
+    outComment6 = out6
+    outComment7 = out7
+    outComment8 = out8
+    outComment9 = out9
+    initCode = "# For backward compatibility, set up CTX as alias for ctx
+CTX = ctx # ctx is the network's context, not RunPythonScript's"
+    wakeUpCode = ""
+    code = "*import numpy as np
+
+# =====================================
+# 1. Dimensions de l'image echographique
+# =====================================
+
+W = 562
+H = 471
+
+# =====================================
+# 2. Coefficient de gain TGC
+# =====================================
+
+k = 1.0
+
+# Valeurs a tester :
+# k = 0.0 : aucune compensation
+# k = 0.5 : compensation faible
+# k = 1.0 : compensation moyenne
+# k = 2.0 : compensation forte
+
+# =====================================
+# 3. Normalisation de la profondeur
+# =====================================
+
+z = np.linspace(0, 1, H, dtype=np.float32)
+
+# =====================================
+# 4. Calcul du gain en profondeur
+# =====================================
+
+gain = 1 + k * z
+
+# =====================================
+# 5. Creation de la rampe TGC
+# =====================================
+
+rampe = np.tile(gain[:, None], (1, W))
+rampe = rampe.astype(np.float32)
+
+# Conversion au format MeVisLab (Z,Y,X)
+rampe = rampe[np.newaxis, :, :]
+
+# =====================================
+# 6. Transmission vers PythonImage
+# =====================================
+
+interface = ctx.module("PythonImage").call("getInterface")
+
+interface.setImage(
+    rampe,
+    minMaxValues=(1.0, 1.0 + k)
+)
+
+# =====================================
+# 7. Affichage des resultats
+# =====================================
+
+print("===== COMPENSATION TGC =====")
+print("Dimensions :", W, "x", H)
+print("Coefficient k :", k)
+print("Gain minimum :", np.min(rampe))
+print("Gain maximum :", np.max(rampe))
+print("Gain moyen :", np.mean(rampe))
+print("Rampe TGC generee avec succes !")*"
+    finalizeCode = ""
+    showFields = FALSE
+    showInitCode = FALSE
+    showWakeUpCode = FALSE
+    showCode = TRUE
+    showFinalizeCode = FALSE
+    showConsole = FALSE
+  }
+}
+module Arithmetic2 {
+  internal {
+    frame = "1609 181 96 72"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "591 461 352 99"
+        relativePosition = "-0.0007 0.0066"
+        sizeHint = "352 99"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = Arithmetic2
+    function = Multiply
+    outputImageSize = AdaptOutputImageSize
+    constant = 0
+    autoReplicate = FALSE
+  }
+}
+module View2D {
+  internal {
+    frame = "1613 69 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "978 406 400 400"
+        relativePosition = "0.2669 -0.0537"
+        sizeHint = "400 400"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = View2D5
+    inventorInputOn = TRUE
+    inventorOutputOn = FALSE
+    view2DExtensionsOn = TRUE
+    startSlice = 0
+    numSlices = 1
+    numXSlices = 1
+    sliceStep = 1
+    slab = 1
+    blendMode = BLEND_REPLACE
+    timePoint = 0
+    maxTimePoint = 0
+    filterMode = FILTER_LINEAR
+    standardKeys = TRUE
+    cineMode = CINE_ZT
+    cineDirection = CINE_FORWARD
+    cineRepeat = CINE_ONCE
+    cineSpeed = 0.1
+    cineAlwaysReset = TRUE
+    snapToCenter = TRUE
+    zoomMode = VIEW2D_AUTO_ZOOM
+    unzoomOnImageChange = FALSE
+    sliceZoom = 1
+    sliceZoomSynced = 1
+    baseColor = "1 1 1"
+    margin = "2 2"
+    sliceOrigin = "0 0"
+    useShaders = TRUE
+    useManagedInteraction = FALSE
+    lutCenter = 255
+    lutWidth = 510
+    annotationOn = TRUE
+    annotationMode = ANNO_MODE_AUTO
+    annotationSizeMode = ANNO_SHOW_DETAILED
+    annotationCol = "0.899999976158142 0.899999976158142 0.899999976158142"
+    annotationFontSize = ANNO_SIZE_AUTO
+    annoCoords = Voxel
+    annoCTValue = AsIs
+    borderOn = FALSE
+    borderColor = "0.899999976158142 0.899999976158142 0.899999976158142"
+    valueHighPrecision = TRUE
+    maxPrecision = 4
+    enableSlicing = TRUE
+    showColorChannelValues = FALSE
+    colorChannelSeparator = " / "
+    scaleLUTForNewImage = FALSE
+    computeLUTOnImageChange = TRUE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1437 373 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "540 207 454 604"
+        relativePosition = "-0.0007 -0.2719"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1413 445 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics1
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1413 525 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics2
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1421 589 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics3
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1421 653 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics4
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module ImageStatistics {
+  internal {
+    frame = "1421 725 120 56"
+    moduleGroupName = ""
+    windows {
+      window _default {
+        geometry = "0 0 0 0"
+        sizeHint = "454 604"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = ImageStatistics5
+    innerMin = 0
+    innerMax = 1
+    updateMode = AutoUpdate
+    perSlice = FALSE
+    currentSlice = 0
+    lowerWidth = 0
+    upperWidth = 0
+    useMask = FALSE
+  }
+}
+module RunPythonScript {
+  internal {
+    frame = "1905 173 160 56"
+    moduleGroupName = ""
+    showNetworkPanel = true
+    windows {
+      window _default {
+        geometry = "454 357 627 306"
+        relativePosition = "0.0000 -0.1075"
+        sizeHint = "627 306"
+        wasOpen = no
+      }
+    }
+  }
+  fields {
+    instanceName = RunPythonScript1
+    in0 = ""
+    in1 = ""
+    in2 = ""
+    in3 = ""
+    in4 = ""
+    in5 = ""
+    in6 = ""
+    in7 = ""
+    in8 = ""
+    in9 = ""
+    inBaseComment = inBase
+    inComment0 = in0
+    inComment1 = in1
+    inComment2 = in2
+    inComment3 = in3
+    inComment4 = in4
+    inComment5 = in5
+    inComment6 = in6
+    inComment7 = in7
+    inComment8 = in8
+    inComment9 = in9
+    autoUpdate = TRUE
+    autoApply0 = TRUE
+    autoApply1 = TRUE
+    autoApply2 = TRUE
+    autoApply3 = TRUE
+    autoApply4 = TRUE
+    autoApply5 = TRUE
+    autoApply6 = TRUE
+    autoApply7 = TRUE
+    autoApply8 = TRUE
+    autoApply9 = TRUE
+    out0 = ""
+    out1 = ""
+    out2 = ""
+    out3 = ""
+    out4 = ""
+    out5 = ""
+    out6 = ""
+    out7 = ""
+    out8 = ""
+    out9 = ""
+    outComment0 = out0
+    outComment1 = out1
+    outComment2 = out2
+    outComment3 = out3
+    outComment4 = out4
+    outComment5 = out5
+    outComment6 = out6
+    outComment7 = out7
+    outComment8 = out8
+    outComment9 = out9
+    initCode = "# For backward compatibility, set up CTX as alias for ctx
+CTX = ctx # ctx is the network's context, not RunPythonScript's"
+    wakeUpCode = ""
+    code = "*
+import numpy as np
+from matplotlib.figure import Figure
+from matplotlib.backends.backend_agg import FigureCanvasAgg
+import os
+import tempfile
+
+# 1. Recuperation des images depuis MeVisLab
+def lire_image(nom_module):
+    image = ctx.field(nom_module + ".output0").image()
+
+    if image is None:
+        raise RuntimeError("Image invalide : " + nom_module)
+
+    tile = image.getTile(
+        (0, 0, 0, 0, 0, 0),
+        image.imageExtent()
+    )
+
+    return np.squeeze(np.asarray(tile, dtype=np.float32))
+
+
+# 2. Images avant et apres TGC
+avant = lire_image("ImagePropertyConvert")
+apres = lire_image("Arithmetic2")
+
+if avant.ndim != 2 or avant.shape != apres.shape:
+    raise ValueError("Dimensions incompatibles")
+
+
+# 3. Calcul des profils moyens
+profil_avant = np.mean(avant, axis=1)
+profil_apres = np.mean(apres, axis=1)
+
+profondeur = np.linspace(0, 100, avant.shape[0])
+
+
+# 4. Creation du graphique
+fig = Figure(figsize=(10, 6))
+FigureCanvasAgg(fig)
+
+ax = fig.add_subplot(111)
+
+ax.plot(profondeur, profil_avant,
+        color="blue", linewidth=2,
+        label="Avant TGC")
+
+ax.plot(profondeur, profil_apres,
+        color="red", linewidth=2,
+        label="Apres TGC")
+
+ax.set_title("Analyse des intensites en profondeur")
+ax.set_xlabel("Profondeur relative (%)")
+ax.set_ylabel("Intensite moyenne")
+ax.legend()
+ax.grid(True, alpha=0.3)
+
+fig.tight_layout()
+
+
+# 5. Enregistrement et ouverture du graphique
+chemin = os.path.join(
+    tempfile.gettempdir(),
+    "profil_TGC.png"
+)
+
+fig.savefig(chemin, dpi=200)
+os.startfile(chemin)
+
+
+# 6. Resultats dans la console
+print("===== ANALYSE TGC =====")
+print("Dimensions :", avant.shape)
+print("Moyenne avant :", np.mean(avant))
+print("Moyenne apres :", np.mean(apres))
+print("Graphique :", chemin)
+*"
+    finalizeCode = ""
+    showFields = FALSE
+    showInitCode = FALSE
+    showWakeUpCode = FALSE
+    showCode = TRUE
+    showFinalizeCode = FALSE
+    showConsole = FALSE
+  }
+}
+connections {
+  View2D.inImage = ImageLoad.output0
+  Arithmetic1.input0 = ImagePropertyConvert.output0
+  Arithmetic11.input0 = Arithmetic1.output0
+  Arithmetic12.input0 = Arithmetic11.output0
+  View2D1.inImage = Arithmetic12.output0
+  ColorModelConverter.input0 = ImageLoad.output0
+  ImagePropertyConvert.input0 = ColorModelConverter.output0
+  Arithmetic13.input0 = ImagePropertyConvert.output0
+  Arithmetic14.input0 = Arithmetic13.output0
+  Arithmetic15.input0 = Arithmetic14.output0
+  View2D2.inImage = Arithmetic15.output0
+  HistogramEqualization.input0 = ImagePropertyConvert.output0
+  View2D3.inImage = HistogramEqualization.output0
+  itkAdaptiveHistogramEqualizationImageFilter.input0 = ImagePropertyConvert.output0
+  View2D4.inImage = itkAdaptiveHistogramEqualizationImageFilter.output0
+  Arithmetic2.input0 = ImagePropertyConvert.output0
+  Arithmetic2.input1 = PythonImage.output0
+  View2D5.inImage = Arithmetic2.output0
+  ImageStatistics.input0 = ImagePropertyConvert.output0
+  ImageStatistics1.input0 = Arithmetic12.output0
+  ImageStatistics2.input0 = Arithmetic15.output0
+  ImageStatistics3.input0 = HistogramEqualization.output0
+  ImageStatistics4.input0 = itkAdaptiveHistogramEqualizationImageFilter.output0
+  ImageStatistics5.input0 = Arithmetic2.output0
+}
+networkModel = ""

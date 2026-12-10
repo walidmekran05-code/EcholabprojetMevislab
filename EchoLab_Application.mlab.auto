@@ -1,0 +1,31 @@
+// MDL v1 utf8
+mevislabVersion = 5.0.0.6
+network {
+  watchlist = ""
+}
+module Echolab {
+  internal {
+    frame = "1301 385 88 56"
+    moduleGroupName = ""
+    localMacro = 1
+    windows {
+      window _default {
+        geometry = "7 30 945 719"
+        relativePosition = "-0.1875 -0.4660"
+        sizeHint = "1548 739"
+        wasOpen = yes
+      }
+    }
+  }
+  fields {
+    instanceName = Echolab
+    filepath = "$(LOCAL)/benign (1).png"
+    gamma = 0.5
+    logarithme = 45.9859
+    alpha = 0.5
+    beta = 0.69999999
+    gainTGC = 1
+  }
+}
+connections = ""
+networkModel = ""
